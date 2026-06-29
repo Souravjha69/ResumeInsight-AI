@@ -1,0 +1,39 @@
+# ── Node ──────────────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Build outputs ──────────────────────────────────────────────────────────────
+dist/
+.output/
+.vercel/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Environment secrets ────────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Training data (download from Kaggle — see README step 3) ──────────────────
+data/raw/*.csv
+data/processed/converted/
+data/processed/converted_test/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Editor ────────────────────────────────────────────────────────────────────
+.idea/
+*.swp
+*.swo

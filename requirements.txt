@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+sentence-transformers
+pyyaml
+pypdf
+matplotlib
+joblib
+fastapi
+uvicorn[standard]
+python-multipart
